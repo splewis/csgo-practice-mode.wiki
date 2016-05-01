@@ -27,3 +27,16 @@ All of the following commands can only be used on _your_ grenades. They will app
 - ``.spawn <number>``: teleports you to a spawn # for the maps's spawns, if no number is given the nearest map spawn is used (uses your current CT/T team to decide which team's spawns to use)
 - ``.worstspawn``: teleports you to your team's furthest spawn from your current position
 - ``.timer``: starts a timer when you start moving in any direction, and stops it when you stop moving, telling you the duration of time between starting/stopping
+
+## Client settings (cookies)
+Clients can change some settings via sourcemod cookies.
+- ``practicemode_grenade_airtime``: whether grenade airtime duration is shown
+- ``practicemode_flash_threshold``: number of seconds a flash must last to be successful (when using .flash)
+- ``practicemode_testflash_delay``: number of seconds after throwing a flash before being teleported (when using .flash)
+
+These can be changed in console using ``sm_cookies <cookiename> <value>``.
+
+For example:
+- ``sm_cookies practicemode_grenade_airtime 1``
+- ``sm_cookies practicemode_flash_threshold 2.0``
+- ``sm_cookies practicemode_testflash_delay 0.3``
