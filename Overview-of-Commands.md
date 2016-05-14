@@ -12,10 +12,12 @@
 ### Modifying a saved grenade
 All of the following commands can only be used on _your_ grenades. They will apply to the last saved grenade you went to, whether by ``.save``, ``.nades``, or ``.goto``.
 - ``.desc <description>``: adds a grenade description to your last grenade 
+- ``.rename <new name>``: renames your last grenade
 - ``.addcat <category> ...``: adds a category to your last grenade
 - ``.removecat <category>``: removes a category from your last grenade
 - ``.clearcats``: removes all categories on your last grenade
 - ``.deletecat <category>``: removes a category from **all** of your saved grenades
+- ``.copy <username> <grenadeid>``: copies another user's grenade and saves it for you
 
 ## Testing grenades
 - ``.last``: teleports you back to where you threw your last grenade from
