@@ -28,6 +28,8 @@ All of the following commands can only be used on _your_ grenades. They will app
 
 ## Miscellaneous
 - ``.spawn <number>``: teleports you to a spawn # for the maps's spawns, if no number is given the nearest map spawn is used (uses your current CT/T team to decide which team's spawns to use)
+- ``.namespawn <name>``: saves the closest spawn to you under a name, which can be gone to via ``.spawn <name>``
+- ``.bestspawn``: teleports you to your team's closest spawn from your current position (same as .spawn with no arugment)
 - ``.worstspawn``: teleports you to your team's furthest spawn from your current position
 - ``.timer``: starts a timer when you start moving in any direction, and stops it when you stop moving, telling you the duration of time between starting/stopping
 
