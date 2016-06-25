@@ -1,4 +1,5 @@
-Practicemode stores several things:
+Practicemode stores several things in files. If switching to a new server, you should copy these files along so you don't lose all your saved data.
+
 
 ### Grenade positions
 Grenade positions are all stored in keyvalues files in the ``addons/sourcemod/data/practicemode/grenades`` directory as of 1.1.0. Previously, there were saved in ``addons/sourcemod/data/practicemode_grenades``.
@@ -7,5 +8,3 @@ Grenade positions are all stored in keyvalues files in the ``addons/sourcemod/da
 Spawn names are stored in a keyvalues file in ``addons/sourcemod/data/practicemode/spawns``.
 
 
-
-If switching to a new server, you should copy these files along so you don't lose all your saved data.
