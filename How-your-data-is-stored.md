@@ -5,3 +5,7 @@ Grenade positions are all stored in keyvalues files in the ``addons/sourcemod/da
 
 ### Spawn names
 Spawn names are stored in a keyvalues file in ``addons/sourcemod/data/practicemode/spawns``.
+
+
+
+If switching to a new server, you should copy these files along so you don't lose all your saved data.
