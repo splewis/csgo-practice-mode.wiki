@@ -32,6 +32,8 @@ Overrides
 
 This will make it so that anyone trying to use the above commands (.nades, etc.) will need the "b" admin flag. Of course, you will still need to give [those admin flags](https://wiki.alliedmods.net/Adding_Admins_(SourceMod)).
 
+## Adding admins in sourcemod
+
 The easiest way to do that, is to edit ``addons/sourcemod/configs/admins_simple.ini`` to look something like:
 ```
 "STEAM_0:1:16"		"b"	
