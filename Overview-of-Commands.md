@@ -1,7 +1,7 @@
 ## General commands
 
 - ``.setup`` displays the practicemode menu
-- ``.help``: displays chat commands
+- ``.help``: displays this page
 
 ## Saving grenade positions
 - ``.nades [player or category]``: displays a menu to select saved grenade positions, this shows all frenades if no player or category is given
