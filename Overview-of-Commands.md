@@ -28,10 +28,11 @@ All of the following commands can only be used on _your_ grenades. They will app
 - ``.stopflash``: stops flash testing
 
 ## Bot commands
-- ``.bot``: adds a bot where you're standing
+- ``.bot``: adds a bot where you're standing (or crouching!); ``.crouchbot`` to force a crouching bot
 - ``.botplace``: adds a bot at the point you're looking at (similar to the ``bot_place`` command)
 - ``.nobot``: removes a bot you've added with ``.bot`` (can also use ``.kickbot`` or ``.removebot``)
-- ``.boost``: spawns a bot boosting you 
+- ``.boost``: spawns a bot boosting you (crouch-boosting if you're crouching); ``.crouchboost`` to force a crouching bot
+
 
 ## Spawn commands
 - ``.spawn <number>``: teleports you to a spawn # for the maps's spawns, if no number is given the nearest map spawn is used (uses your current CT/T team to decide which team's spawns to use)
