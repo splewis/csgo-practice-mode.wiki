@@ -33,6 +33,7 @@ All of the following commands can only be used on _your_ grenades. They will app
 - ``.bestspawn``: teleports you to your team's closest spawn from your current position (same as .spawn with no arugment)
 - ``.worstspawn``: teleports you to your team's furthest spawn from your current position
 - ``.timer``: starts a timer when you start moving in any direction, and stops it when you stop moving, telling you the duration of time between starting/stopping
+- ``.timer2``: starts a timer immediately and stops it when you type .timer2 again, telling you the duration of time.
 - ``.fastfoward`` (or ``.ff``): speeds up the server clock so the next 20 seconds lasts just 1 second (new in 1.1.3)
 
 ## Client settings (cookies)
