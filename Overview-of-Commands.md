@@ -27,14 +27,22 @@ All of the following commands can only be used on _your_ grenades. They will app
 - ``.flash``:  saves you position to test flashbangs against it. Use this command in a spot you want to try to blind, then move and throw the flashbang; you will be teleported back to the position and see how effective the flashbang is
 - ``.stopflash``: stops flash testing
 
-## Miscellaneous
+## Bot commands
+- ``.bot``: adds a bot where you're standing
+- ``.botplace``: adds a bot at the point you're looking at (similar to the ``bot_place`` command)
+- ``.nobot``: removes a bot you've added with ``.bot`` (can also use ``.kickbot`` or ``.removebot``)
+- ``.boost`: spawns a bot boosting you 
+
+## Spawn commands
 - ``.spawn <number>``: teleports you to a spawn # for the maps's spawns, if no number is given the nearest map spawn is used (uses your current CT/T team to decide which team's spawns to use)
 - ``.namespawn <name>``: saves the closest spawn to you under a name, which can be gone to via ``.spawn <name>``
 - ``.bestspawn``: teleports you to your team's closest spawn from your current position (same as .spawn with no arugment)
 - ``.worstspawn``: teleports you to your team's furthest spawn from your current position
+
+## Miscellaneous
 - ``.timer``: starts a timer when you start moving in any direction, and stops it when you stop moving, telling you the duration of time between starting/stopping
-- ``.timer2``: starts a timer immediately and stops it when you type .timer2 again, telling you the duration of time.
-- ``.fastfoward`` (or ``.ff``): speeds up the server clock so the next 20 seconds lasts just 1 second (new in 1.1.3)
+- ``.timer2``: starts a timer immediately and stops it when you type .timer2 again, telling you the duration of time
+- ``.fastfoward`` (or ``.ff``): speeds up the server clock so the next 20 seconds lasts just 1 second 
 
 ## Client settings (cookies)
 Clients can change some settings via sourcemod cookies.
