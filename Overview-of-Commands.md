@@ -27,7 +27,7 @@ All of the following commands can only be used on _your_ grenades. They will app
 - ``.flash``:  saves you position to test flashbangs against it. Use this command in a spot you want to try to blind, then move and throw the flashbang; you will be teleported back to the position and see how effective the flashbang is
 - ``.stopflash``: stops flash testing
 
-## Bot commands
+## Bot commands (new in 1.1.3+)
 - ``.bot``: adds a bot where you're standing (or crouching!); ``.crouchbot`` to force a crouching bot
 - ``.botplace``: adds a bot at the point you're looking at (similar to the ``bot_place`` command)
 - ``.nobot``: removes a bot you've added with ``.bot`` (can also use ``.kickbot`` or ``.removebot``)
