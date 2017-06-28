@@ -36,11 +36,11 @@ This will make it so that anyone trying to use the above commands (.nades, etc.)
 
 The easiest way to do that, is to edit ``addons/sourcemod/configs/admins_simple.ini`` to look something like:
 ```
-"STEAM_0:1:16"		"b"	
-"STEAM_0:1:17"		"b"	
-"STEAM_0:1:18"		"b"	
-"STEAM_0:1:19"		"b"	
-"STEAM_0:1:20"		"b"		
+"STEAM_0:1:16"		"g"	
+"STEAM_0:1:17"		"g"	
+"STEAM_0:1:18"		"g"	
+"STEAM_0:1:19"		"g"	
+"STEAM_0:1:20"		"g"		
 ```
 
 Obviously, replace the steamids with the correct ones. You can use any flag (or multiple) flags you want instead of the basic "b" flag. Read more about the flags at https://wiki.alliedmods.net/Adding_Admins_(SourceMod)#Levels.
