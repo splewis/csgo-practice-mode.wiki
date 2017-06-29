@@ -14,7 +14,7 @@ Overrides
 
 
 ## Grenade commands
-Sometimes you don't people outside your team seeing every set nade you are learning.
+Sometimes you don't people outside your team seeing every set nade you are learning. **By default, anyone can see your nades via .nades**.
 
 The best way to protect saved nades is to add [admin command overrides](https://wiki.alliedmods.net/Overriding_Command_Access_(Sourcemod)). 
 
