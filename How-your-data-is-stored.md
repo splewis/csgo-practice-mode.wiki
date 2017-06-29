@@ -1,4 +1,4 @@
-Practicemode stores several things in files. If switching to a new server, you should copy these files along so you don't lose all your saved data. Data is updated on map changes, or when a user disconnects.
+Practicemode stores several things in files. If switching to a new server, you should copy these files along so you don't lose all your saved data. The files are saved on map changes, anytime a user disconnects.
 
 ### Grenade positions
 Grenade positions are all stored in keyvalues files in the ``addons/sourcemod/data/practicemode/grenades`` directory as of 1.1.0. 
