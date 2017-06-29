@@ -43,6 +43,6 @@ The easiest way to do that, is to edit ``addons/sourcemod/configs/admins_simple.
 "STEAM_0:1:20"		"g"		
 ```
 
-Obviously, replace the steamids with the correct ones. You can use any flag (or multiple) flags you want instead of the basic "b" flag. Read more about the flags at https://wiki.alliedmods.net/Adding_Admins_(SourceMod)#Levels.
+Obviously, replace the steamids with the correct ones. You can use any flag (or multiple) flags you want instead of the mapchange"g" flag. Read more about the flags at https://wiki.alliedmods.net/Adding_Admins_(SourceMod)#Levels.
 
 If you're the server owner you probably want just the "z" flag for root access.
