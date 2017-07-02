@@ -33,6 +33,10 @@ All of the following commands can only be used on _your_ grenades. They will app
 - ``.nobot``: removes a bot you've added with ``.bot`` (can also use ``.kickbot`` or ``.removebot``)
 - ``.boost``: spawns a bot boosting you (crouch-boosting if you're crouching); ``.crouchboost`` to force a crouching bot
 
+### Coming soon...
+- ``.movebot``: moves the last bot you placed to your current position
+- ``.nobots``: clears all bots (``.clearbots``, ``.removebots``, .``.kickbots`` also work)
+
 
 ## Spawn commands
 - ``.spawn``: same as ``.bestspawn`` (closest spawn)
