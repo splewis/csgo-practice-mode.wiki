@@ -37,7 +37,7 @@ All of the following commands can only be used on _your_ grenades. They will app
 ## Spawn commands
 - ``.spawn``: same as ``.bestspawn`` (closest spawn)
 - ``.spawn <number>``: teleports you to a spawn # for the maps's spawns
-- ``.namespawn <name>``: saves the closest spawn to you under a name, which can be gone to via ``.spawn <name>``
+- ``.namespawn <name>``: saves the closest spawn to you under a name, which can then be gone to via ``.spawn <name>``
 - ``.bestspawn``: teleports you to your team's closest spawn from your current position 
 - ``.worstspawn``: teleports you to your team's furthest spawn from your current position
 
