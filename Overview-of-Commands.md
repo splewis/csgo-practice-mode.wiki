@@ -35,7 +35,7 @@ All of the following commands can only be used on _your_ grenades. They will app
 
 ### Coming soon...
 - ``.movebot``: moves the last bot you placed to your current position
-- ``.nobots``: clears all bots (``.clearbots``, ``.removebots``, .``.kickbots`` also work)
+- ``.nobots``: clears all bots (``.clearbots``, ``.removebots``, ``.kickbots`` also work)
 
 
 ## Spawn commands
