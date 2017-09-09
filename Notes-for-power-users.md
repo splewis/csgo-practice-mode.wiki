@@ -5,6 +5,7 @@ For a team server where you trust your teammates, I recommend setting ``sm_pract
 You can also make your life easier if you follow a consistent naming convention. Here's what I suggest:
 - Name according to side, then grenade type, then a broad location, then the specific name
 - Example: T smoke: A jungle smoke
+- Set ``sm_practicemode_alphabetize_nades 1``
 
 Using categories effectively will also help you browse nades. E.g., going through your mirage A smokes and typing ``.cat Standard A smokes`` on each of them.
 
