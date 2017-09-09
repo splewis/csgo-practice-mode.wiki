@@ -1,11 +1,11 @@
-## Keeping your saved grenades organized
+### Keeping your saved grenades organized
 
 
 
-## Using grenade filters effectively
+### Using grenade filters effectively
 
 
-## Difference between ``.last`` and ``.back``
+### Difference between ``.last`` and ``.back``
 
 The plugin maintains a history of each grenade you've thrown in your current session. It also maintains a pointer to where you are in that history when using the ``.back`` and ``.forward`` commands.
 
