@@ -54,6 +54,7 @@ Example:
 Say you are testing an execute with 2 smokes (call them 1,2), and 2 flashes (call them 3,4).
 
 You could save all your nades, put them in category "sick execute", then go to your flashes:
+
 ``.goto 3``, ``.savedelay 2``
 ``.goto 4``, ``.savedelay 3``
 
