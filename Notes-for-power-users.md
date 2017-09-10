@@ -46,11 +46,18 @@ Throw 5 nades (call them: 1,2,3,4,5), now here's what happens when you run some 
 - ``.back`` takes you to nade 3.
 - ``.last`` takes you to nade 5.
 
+### Testing execute timings
 
+When designing executes, you may want to test the timing of the flashes thrown after smokes/molotovs. The ``.setdelay`` command is very useful here. When you use it, your .throw on the grenade (when ``.throw``ing a category) will be delayed by that duration.
 
+Example: 
+Say you are testing an execute with 2 smokes (call them 1,2), and 2 flashes (call them 3,4).
 
+You could save all your nades, put them in category "sick execute", then go to your flashes:
+``.goto 3``, ``.savedelay 2``
+``.goto 4``, ``.savedelay 3``
 
-
-
-
-
+Running ``.throw sick execute`` will have this effect:
+- instantly throwing the smokes (1,2)
+- in two seconds, throw the first flash (3)
+- in three seconds, throw the second flash (4)
