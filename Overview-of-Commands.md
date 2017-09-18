@@ -1,4 +1,6 @@
-Please see https://github.com/splewis/csgo-practice-mode/blob/master/README.md#commands for an updated list. This page will no longer be updated. If you're seeing this message ingame, your plugin is out of date and you should update at https://github.com/splewis/csgo-practice-mode/releases
+Please see https://github.com/splewis/csgo-practice-mode/blob/master/README.md#commands for an updated list. This page will no longer be updated. 
+
+If you're seeing this message ingame, your plugin is out of date and you should update at https://github.com/splewis/csgo-practice-mode/releases.
 
 ## General commands
 
