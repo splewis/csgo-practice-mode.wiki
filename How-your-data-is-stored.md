@@ -11,5 +11,4 @@ Spawn names are stored in a keyvalues file in ``addons/sourcemod/data/practicemo
 
 ### Backing things up
 
-If you value the grenades you have saved, I strongly recommend backing up the **addons/sourcemod/data/practicemode** directory. A bug in the plugin could potentially cause you to lose all grenades on a map.
-
+Since 1.2.0, the last 30 revisions of each map's nade data file is automatically backed up. Check the ``backups`` directory in ```addons/sourcemod/data/practicemode/grenades/backups`` to find them.
