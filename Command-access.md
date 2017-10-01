@@ -12,21 +12,30 @@ Overrides
 }
 ```
 
+## Launching practicemode
 
-## Grenade commands
-Sometimes you don't people outside your team seeing every set nade you are learning. **By default, anyone can see your nades via .nades**.
+You may want anyone to be able to use the .setup menu (and sm_prac command). **By default this requires the mapchange ("g") flag.** You can change this by adding an admin command override to the "sm_prac" command.
 
-The best way to protect saved nades is to add [admin command overrides](https://wiki.alliedmods.net/Overriding_Command_Access_(Sourcemod)). 
+For example:
 
 You should edit ``addons/sourcemod/configs/admin_overrides.cfg`` to look something like:
 ```
 Overrides
 {
-	"sm_gotogrenade"	"b"
-	"sm_grenades"	    "b"
-	"sm_savegrenade"	"b"
-	"sm_categories"  	"b"
-	"sm_copygrenade"	"b"
+	"sm_prac"	""
+}
+```
+
+## Changing map
+By default ``.map`` require admins mapchange access (the ``g`` flag).
+
+You can edit that to allow anyone to use it:
+
+Edit ``addons/sourcemod/configs/admin_overrides.cfg`` to look something like:
+```
+Overrides
+{
+	"sm_practicemap"	""
 }
 ```
 
