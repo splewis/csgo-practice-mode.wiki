@@ -12,7 +12,7 @@ Overrides
 }
 ```
 
-## Launching practicemode
+## Changing map
 
 You may want anyone to be able to use the .setup menu (and sm_prac command). **By default this requires the mapchange ("g") flag.** You can change this by adding an admin command override to the "sm_prac" command.
 
