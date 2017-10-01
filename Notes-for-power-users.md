@@ -62,3 +62,9 @@ Running ``.throw sick execute`` will have this effect:
 - instantly throwing the smokes (1,2)
 - in two seconds, throw the first flash (3)
 - in three seconds, throw the second flash (4)
+
+### Other commands to know
+
+When you enable ``sv_cheats``, there are many useful commands built into CS:GO you should know about. These are all **console** commands, not chat ones.
+- ``endround``: immediately ends the round (useful for dry running, faster than ``mp_restartgame``)
+- ``god``: enables god mode
