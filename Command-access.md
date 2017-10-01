@@ -22,7 +22,7 @@ You should edit ``addons/sourcemod/configs/admin_overrides.cfg`` to look somethi
 ```
 Overrides
 {
-	"sm_prac"	""
+	"sm_practicemap"	""
 }
 ```
 
