@@ -13,20 +13,6 @@ Overrides
 ```
 
 ## Changing map
-
-You may want anyone to be able to use the .setup menu (and sm_prac command). **By default this requires the mapchange ("g") flag.** You can change this by adding an admin command override to the "sm_prac" command.
-
-For example:
-
-You should edit ``addons/sourcemod/configs/admin_overrides.cfg`` to look something like:
-```
-Overrides
-{
-	"sm_practicemap"	""
-}
-```
-
-## Changing map
 By default ``.map`` require admins mapchange access (the ``g`` flag).
 
 You can edit that to allow anyone to use it:
