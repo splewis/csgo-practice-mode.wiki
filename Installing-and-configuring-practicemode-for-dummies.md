@@ -1,13 +1,17 @@
 (wip)
 
+### Step 0: Figure out your host's Operating System (OS)
+
+Join your server. Type ``status``. There is a line that says "os" on it. Either Windows or Linux is written next to it.
+
 ### Step 1: Installing Metamod:Source
 
-[MetaMod:Source](http://www.sourcemm.net/downloads).
+Go to the MetaMod:Source [download page](https://metamodsource.net/downloads.php). Hit the appropriate "Windows" or "Linux" button at the top. Open the download, and extract it anywhere (for example: your desktop). The only directory you should see is a ``addons`` directory. 
 
 
 ### Step 2: Installing sourcemod
 
-[SourceMod](http://www.sourcemod.net/downloads.php)
+Go to the Sourcemod [download page](http://www.sourcemod.net/downloads.php).  Hit the appropriate "Windows" or "Linux" button at the top. Open the download, and extract it anywhere (for example: your desktop). You should see two directories: ``addons`` and ``cfg``.
 
 ### Step 3: Installing practicemode
 
