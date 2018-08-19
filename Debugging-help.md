@@ -23,3 +23,8 @@ From the server console or in a client console, type:
 ## Getting error logs
 
 Check ``addons/sourcemod/logs``. The files are called something like ``error_20170831.log``.
+
+
+## Why isn't "latest" a useful version?
+
+Because it's not a version. Even if it's obvious what the "latest commit" or "latest release" is right now, it will make it much harder to understand the issue in the future when it won't be as obvious.
