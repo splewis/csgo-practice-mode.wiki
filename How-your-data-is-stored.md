@@ -18,4 +18,4 @@ Since 1.2.0, the last 30 revisions of each map's nade data file is automatically
 
 Save the ``addons/sourcemod/data/practicemode`` directory. Copy it to the new server.
 
-Just copying the entire ``addons`` directory maybe be easier as well - that copies your entire SourceMod installation and all plugins/configs.
+Just copying the entire ``addons`` directory may be be easier as well - that copies your entire SourceMod installation and all plugins/configs.
