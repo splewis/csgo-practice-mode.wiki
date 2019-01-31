@@ -12,3 +12,10 @@ Spawn names are stored in a keyvalues file in ``addons/sourcemod/data/practicemo
 ### Backing things up
 
 Since 1.2.0, the last 30 revisions of each map's nade data file is automatically backed up. Check the ``backups`` directory in ``addons/sourcemod/data/practicemode/grenades/backups`` to find them.
+
+
+### Moving data to a new server
+
+Save the ``addons/sourcemod/data/practicemode`` directory. Copy it to the new server.
+
+Just copying the entire ``addons`` directory maybe be easier as well - that copies your entire SourceMod installation and all plugins/configs.
