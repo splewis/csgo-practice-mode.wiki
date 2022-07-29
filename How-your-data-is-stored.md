@@ -8,6 +8,13 @@ Previously, there were saved in ``addons/sourcemod/data/practicemode_grenades``.
 ### Spawn names
 Spawn names are stored in a keyvalues file in ``addons/sourcemod/data/practicemode/spawns``.
 
+### Bot replay files
+
+Replay data is stored across two directories:
+* The individual botmimic replay recording files are under  ``addons/sourcemod/data/botmimic/replays``
+* Metadata files created by practicemode (storing the replay name, etc.) are under ``addons/sourcemod/data/practicemode/replays``
+
+
 
 ### Backing things up
 
